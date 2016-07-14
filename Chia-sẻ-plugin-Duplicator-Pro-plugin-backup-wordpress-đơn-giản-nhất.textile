@@ -2,7 +2,7 @@ Duplicator Pro là plugin chuyên giúp backup dữ liệu trên wordpress mà c
 
 Duplicator Pro Plugin
 
-Mình sẽ vào luôn chủ đề chính là chia sẻ plugin (http://xanpo.com/wordpress/plugins) này cho các bạn với tiêu chí AN TOÀN 100% – Tải từ website chính chủ về từ lâu nhưng mình không xài, thích thì tải về cho vui vậy đó nên bạn muốn tìm cách sử dụng thì vui lòng google hộ mình nhé.
+Mình sẽ vào luôn chủ đề chính là "chia sẻ plugin":http://xanpo.com/wordpress/plugins này cho các bạn với tiêu chí AN TOÀN 100% – Tải từ website chính chủ về từ lâu nhưng mình không xài, thích thì tải về cho vui vậy đó nên bạn muốn tìm cách sử dụng thì vui lòng google hộ mình nhé.
 
 Trang chủ của Plugin ở đây: https://snapcreek.com/duplicator/
 
@@ -12,7 +12,7 @@ Có gì trong plugin Duplicator Pro
 
     File zip cài đặt (không kèm KEY nhé, bởi mình không thích bỏ vào)
     Phiên bản được chia sẻ là Duplicator Pro 2.03 (đẹp trai limit editon)
-    Khi download theme (http://xanpo.com/wordpress/themes) hay plugin từ XANPO.COM bạn được đảm bảo AN TOÀN tuyệt đối, mình không bao giờ hại ĐỒNG BÀO ta (nếu có con gì trong đó thì do thằng chủ plugin nó đưa vào, anh em chúng ta sẽ kiện nó xói đầu).
+    Khi "download theme miễn phí":http://xanpo.com/wordpress/themes hay plugin từ XANPO.COM bạn được đảm bảo AN TOÀN tuyệt đối, mình không bao giờ hại ĐỒNG BÀO ta (nếu có con gì trong đó thì do thằng chủ plugin nó đưa vào, anh em chúng ta sẽ kiện nó xói đầu).
 
 Công dụng của plugin Duplicator Pro
 
